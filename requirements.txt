@@ -1,0 +1,6 @@
+ultralytics>=8.3      # YOLOv8 + RT-DETR training/inference, VisDrone.yaml
+sahi>=0.11            # sliced (tiled) inference
+pycocotools>=2.0.7    # official COCO mAP incl. AP_small/medium/large
+opencv-python>=4.8    # image I/O, drawing boxes
+matplotlib>=3.7       # plots
+pandas>=2.0           # reading results.csv, building tables

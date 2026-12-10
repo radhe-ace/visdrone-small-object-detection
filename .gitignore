@@ -1,0 +1,20 @@
+# --- Big files that must never go to GitHub ---
+# VisDrone images + labels (~2 GB), re-downloaded by Ultralytics
+datasets/
+# Ultralytics training outputs (weights, plots, logs)
+runs/
+# Model weights and exports
+*.pt
+*.onnx
+*.engine
+
+# --- Python junk ---
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
