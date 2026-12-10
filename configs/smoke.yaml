@@ -1,0 +1,6 @@
+# Tiny config ONLY for checking the code runs on a laptop.
+# Trains on the val images. Numbers from this are meaningless and never reported.
+path: datasets/VisDrone
+train: images/val
+val: images/val
+names: {0: pedestrian, 1: people, 2: bicycle, 3: car, 4: van, 5: truck, 6: tricycle, 7: awning-tricycle, 8: bus, 9: motor}

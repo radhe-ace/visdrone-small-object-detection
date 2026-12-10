@@ -1,0 +1,18 @@
+# VisDrone2019-DET dataset config for Ultralytics.
+# Created by: python src/prepare_data.py --splits train val
+# Paths are relative to the repo root (run all scripts from there).
+path: datasets/VisDrone
+train: images/train   # 6471 images
+val: images/val       # 548 images (we report all metrics on this split)
+
+names:
+  0: pedestrian       # a person standing or walking
+  1: people           # a person sitting, lying, riding etc.
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor

@@ -1,0 +1,28 @@
+{
+  "split": "val",
+  "num_images": 548,
+  "num_boxes": 38759,
+  "class_counts": {
+    "pedestrian": 8844,
+    "people": 5125,
+    "bicycle": 1287,
+    "car": 14064,
+    "van": 1975,
+    "truck": 750,
+    "tricycle": 1045,
+    "awning-tricycle": 532,
+    "bus": 251,
+    "motor": 4886
+  },
+  "size_buckets": {
+    "small": 26575,
+    "medium": 11116,
+    "large": 1068
+  },
+  "size_fraction": {
+    "small": 0.6856472045202404,
+    "medium": 0.2867979050027091,
+    "large": 0.02755489047705049
+  },
+  "median_box_side_px": 22.80350850198276
+}
