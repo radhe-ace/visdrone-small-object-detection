@@ -38,7 +38,7 @@ A detector run at 640 px first shrinks a 1360 px wide image 2.1× (a 1920 px ima
 ## How to reproduce
 
 ```bash
-git clone https://github.com/<user>/visdrone-small-object-detection.git
+git clone https://github.com/radhe-ace/visdrone-small-object-detection.git
 cd visdrone-small-object-detection
 python3.11 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
